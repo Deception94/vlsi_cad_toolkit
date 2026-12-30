@@ -40,7 +40,7 @@ tclsh flow_check.tcl alu_design
 python3 log_analyzer.py alu_design
 ```
 
-##Sample Output
+## Sample Output
 
 **Workspace Initialization ('init_workspace.sh'):**
 ```text
