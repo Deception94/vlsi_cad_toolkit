@@ -6,7 +6,7 @@ A lightweight Linux automation toolkit built with **Bash**, **TCL** and **Python
 
 | Script | Language | Role |
 |---|---|---|
-| `init_workspace.tcl` | Bash | Creates a standardized project directory (`rtl/`, `sim/`, `logs/`, `reports/`, `work/`), generates a starter Cadence `cds.lib` file, and checks required tools in `PATH`.|
+| `init_workspace.sh` | Bash | Creates a standardized project directory (`rtl/`, `sim/`, `logs/`, `reports/`, `work/`), generates a starter Cadence `cds.lib` file, and checks required tools in `PATH`.|
 | `flow_check.tcl` | TCL | Scans the `rtl/` directory for `.v` and `.sv` files, flags missing or empty files, and writes a structured run logs to `logs/flow_check.log`. |
 | `log_analyzer.py` | Python| parses `logs/flow_check.log` using regex to count `ERROR` and `WARNING` entries, extract Worst Negative Slace (`WNS`), evaluate `PASS`/`FAIL` status, and save `reports/summary.txt`. |
 
