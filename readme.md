@@ -31,14 +31,14 @@ touch alu_design/rtl/empty_stub.v
 ```
 
 3. **Run the TCL pre-check to generate a flow log:**
-'''bash
+```bash
 tclsh flow_check.tcl alu_design
-'''
+```
 
 4. **Analyze the log and generate a summary report**
-'''bash
+```bash
 python3 log_analyzer.py alu_design
-'''
+```
 
 ##Sample Output
 
